@@ -1,0 +1,1 @@
+The Vietcong are a mob that spawn in jungle dungeons. They carry a Chunk Shooter and are hostile to the player. On death they drop the AK-47 Blueprints.
